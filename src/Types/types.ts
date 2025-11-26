@@ -1,3 +1,5 @@
+import { ReactNode } from "react";
+
 export interface button {
     id:string
     title: string;
@@ -5,5 +7,13 @@ export interface button {
     leftIcon:React.ReactNode
     rightIcon:React.ReactNode
     href:string
+    
+}
+export interface bentoCardType {
+   src:string
+    title: ReactNode
+    description:string
+    className?:string
+  
     
 }

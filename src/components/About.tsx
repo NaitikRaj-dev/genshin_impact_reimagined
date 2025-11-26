@@ -39,7 +39,7 @@ const About = () => {
       </div>
       <div className="h-dvh w-screen relative" id='clip'>
         <div className="mask-clip-path about-image">
-          <img src="img/about.jpg" alt="Background" className='absolute top-0 left-0 size-full object-cover' />
+          <video src="videos/about.mp4" autoPlay muted loop className='absolute top-0 left-0 size-full object-cover' />
         
         </div>
 

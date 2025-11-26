@@ -131,7 +131,7 @@ const Features = () => {
         </BentoTilt>
 
 
-        <div className="grid grid-cols-1  grid-rows-5 md:grid-cols-2 md:grid-rows-5 gap-7">
+        <div className="grid grid-cols-1  grid-rows-3 md:grid-cols-2 md:grid-rows-2 gap-7">
           {/* center bottom grid */}
           {/* right side */}
           <BentoTilt >

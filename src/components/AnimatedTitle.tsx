@@ -4,7 +4,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
-const AnimatedTitle = ({title, containerClass}:{title:string, containerClass?:string}) => {
+const AnimatedTitle = ({title, containerClass , sectionId}:{title:string, containerClass?:string, sectionId?:string}) => {
 
 const containerRef = useRef(null)
 useEffect(() => {

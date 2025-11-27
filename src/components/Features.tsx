@@ -12,6 +12,7 @@ interface BentoCardProps {
   title: ReactNode;
   description?: string;
   isComingSoon?: boolean;
+  className?: string;
 }
 
 const BentoTilt = ({ children, className = "" }: BentoTiltProps) => {
@@ -48,7 +49,7 @@ const BentoTilt = ({ children, className = "" }: BentoTiltProps) => {
   );
 };
 
-const BentoCard = ({ src, title, description, isComingSoon }: BentoCardProps) => {
+const BentoCard = ({ src, title, description, isComingSoon, className }: BentoCardProps) => {
   const [cursorPosition, setCursorPosition] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
   const [hoverOpacity, setHoverOpacity] = useState<number>(0);
   const hoverButtonRef = useRef<HTMLDivElement>(null);
@@ -73,7 +74,7 @@ const BentoCard = ({ src, title, description, isComingSoon }: BentoCardProps) =>
         loop
         muted
         autoPlay
-        className="absolute left-0 top-0 size-full object-cover object-center"
+        className={`absolute left-0 top-0 size-full object-cover object-center ${className || ''}`}
       />
       <div className="relative z-10 flex size-full flex-col justify-between p-5 text-blue-50">
         <div>
@@ -109,22 +110,22 @@ const BentoCard = ({ src, title, description, isComingSoon }: BentoCardProps) =>
 
 const Features = () => {
   return (
-    <section className="bg-black pb-52">
+    <section id="world" className="bg-black pb-52">
       <div className="container mx-auto px-3 md:px-10">
         <div className="px-5 py-32">
           <p className="font-circular-web text-lg text-blue-50">
             Into the starry void — a tribute to the world that captured our hearts.
           </p>
           <p className="max-w-md font-circular-web text-lg text-blue-50 opacity-50">
-            Reimagining Teyvat with a fan's passion. Where every frame is a painting, every element sings, and the journey feels more magical than ever before.
+            Experience the seven nations like never before. From the freedom of Mondstadt to the contracts of Liyue, every corner of Teyvat is alive.
           </p>
         </div>
 
         <BentoTilt className="border-hsla relative mb-7 h-96 w-full overflow-hidden rounded-md md:h-[80vh] ">
           <BentoCard
             src="videos/showcase_biome.mp4"
-            title={<>az<b>u</b>re</>}
-            description="Immerse yourself in a world that breathes. From whispering winds to eternal thunder, beauty thrives in every corner."
+            title={<>Nat<b>i</b>on of Hy<b>d</b>ro</>}
+            description="Immerse yourself in the waters of Fontaine. Where justice flows like a river and secrets are buried deep beneath the waves."
             isComingSoon
 
           />
@@ -137,9 +138,10 @@ const Features = () => {
           <BentoTilt >
             <BentoCard
               src="videos/ch.mp4"
-              title={<>leg<b>e</b>nds</>}
+              title={<>Cha<b>r</b>acte<b>rs</b></>}
               description="Forged in starlight. Meet the souls who will stand by your side against the abyss."
               isComingSoon
+              className='opacity-60'
             />
           </BentoTilt>
           {/* left side */}
@@ -147,8 +149,8 @@ const Features = () => {
             <BentoTilt>
               <BentoCard
                 src="videos/Genshin_impact_Logo_Animated.mp4"
-                title={<>or<b>i</b>gin</>}
-                description="Where it all began. A gateway to a universe of elemental resonance and eternal wandering."
+                title={<>Mon<b>d</b>sta<b>d</b>t</>}
+                description="Where it all began. The City of Freedom and the start of your journey across Teyvat."
                 isComingSoon
               />
             </BentoTilt>
@@ -156,8 +158,8 @@ const Features = () => {
             <BentoTilt >
               <BentoCard
                 src="videos/paimon_wink.mp4"
-                title={<>gu<b>i</b>de</>}
-                description="Your loyal companion across the stars. Always there to share the journey—and the snacks."
+                title={<>Pai<b>m</b>on</>}
+                description="The best travel companion ever! (And definitely not emergency food.)"
                 isComingSoon
               />
             </BentoTilt>
@@ -165,8 +167,8 @@ const Features = () => {
 
           <BentoCard
             src="videos/hero-5.webm"
-            title={<>un<b>b</b>ound</>}
-            description="Break the chains of the ordinary. Witness combat and movement reimagined with fluid grace."
+            title={<>Com<b>b</b>at</>}
+            description="Master the elements. Unleash powerful reactions and conquer your foes with fluid grace."
             isComingSoon
           />
           <BentoTilt className="bento-tilt_2">
@@ -175,7 +177,7 @@ const Features = () => {
               <div className="absolute inset-0 bg-black/40"></div>
               <div className="relative z-10 flex size-full flex-col justify-between p-5">
                 <h1 className="bento-title special-font max-w-64 text-white">
-                  Co<b>m</b>ing S<b>oo</b>n
+                  Cel<b>e</b>st<b>ia</b>
                 </h1>
 
                 <div className="flex items-center justify-between">
